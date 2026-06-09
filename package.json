@@ -3,6 +3,10 @@
   "version": "1.0.1",
   "description": "docsify plugin for creating dynamic documentation sites",
   "repository": "git@github.com:illBeRoy/docsify-dynamo.git",
+  "homepage": "https://github.com/illBeRoy/docsify-dynamo#readme",
+  "bugs": {
+    "url": "https://github.com/illBeRoy/docsify-dynamo/issues"
+  },
   "author": "Roy Sommer",
   "license": "MIT",
   "private": false,
